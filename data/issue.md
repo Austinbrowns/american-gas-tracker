@@ -1,4 +1,4 @@
-## American Gas Price Report — 2026-12-13
+## American Gas Price Report — 2026-12-14
 
 Movement is ranked by the largest absolute percentage change among regular, mid-grade, premium, and diesel prices for each state.
 
@@ -8,16 +8,16 @@ Movement is ranked by the largest absolute percentage change among regular, mid-
 ### Biggest moves
 | State | Field | Old | New | Difference | Score |
 |---|---|---:|---:|---:|---:|
-| Colorado | diesel_usd_per_gallon | $4.8354 | $4.7624 | -0.0730 | 1.51% |
-| Idaho | diesel_usd_per_gallon | $5.2809 | $5.2064 | -0.0745 | 1.41% |
-| Kansas | diesel_usd_per_gallon | $4.6916 | $4.6256 | -0.0660 | 1.41% |
-| Delaware | regular_usd_per_gallon | $3.3442 | $3.2995 | -0.0447 | 1.34% |
-| Oklahoma | diesel_usd_per_gallon | $4.5014 | $4.4417 | -0.0597 | 1.33% |
-| Utah | diesel_usd_per_gallon | $5.2292 | $5.1628 | -0.0664 | 1.27% |
-| Iowa | diesel_usd_per_gallon | $4.7741 | $4.7145 | -0.0596 | 1.25% |
-| Ohio | regular_usd_per_gallon | $2.9227 | $2.8867 | -0.0360 | 1.23% |
-| Nebraska | diesel_usd_per_gallon | $4.8453 | $4.7864 | -0.0589 | 1.22% |
-| Oregon | premium_usd_per_gallon | $4.5009 | $4.4490 | -0.0519 | 1.15% |
+| Wyoming | premium_usd_per_gallon | $3.9790 | $3.9232 | -0.0558 | 1.40% |
+| Nebraska | diesel_usd_per_gallon | $4.7864 | $4.7276 | -0.0588 | 1.23% |
+| Utah | regular_usd_per_gallon | $3.3219 | $3.2889 | -0.0330 | 0.99% |
+| Ohio | midgrade_usd_per_gallon | $3.4458 | $3.4119 | -0.0339 | 0.98% |
+| New Mexico | regular_usd_per_gallon | $3.2644 | $3.2327 | -0.0317 | 0.97% |
+| Kansas | diesel_usd_per_gallon | $4.6256 | $4.5825 | -0.0431 | 0.93% |
+| Oregon | midgrade_usd_per_gallon | $4.1648 | $4.1276 | -0.0372 | 0.89% |
+| South Dakota | regular_usd_per_gallon | $3.0540 | $3.0268 | -0.0272 | 0.89% |
+| Maine | premium_usd_per_gallon | $4.5557 | $4.5165 | -0.0392 | 0.86% |
+| Louisiana | premium_usd_per_gallon | $3.9812 | $3.9496 | -0.0316 | 0.79% |
 
 ### Appeared or disappeared
 - Appeared: None

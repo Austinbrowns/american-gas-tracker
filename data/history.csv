@@ -1325,3 +1325,54 @@ date,item_id,item,source,region,regular_usd_per_gallon,midgrade_usd_per_gallon,p
 2026-12-13,WI,Wisconsin,aaa_state_prices,Midwest,3.0760,3.6670,4.2492,5.0509
 2026-12-13,WV,West Virginia,aaa_state_prices,South,3.4103,3.8415,4.2919,5.6133
 2026-12-13,WY,Wyoming,aaa_state_prices,West,3.3940,3.6816,3.9790,5.2033
+2026-12-14,AK,Alaska,aaa_state_prices,West,3.9508,4.1797,4.3999,5.5563
+2026-12-14,AL,Alabama,aaa_state_prices,South,3.1211,3.6239,4.0365,5.0330
+2026-12-14,AR,Arkansas,aaa_state_prices,South,2.9230,3.4314,3.8236,4.8048
+2026-12-14,AZ,Arizona,aaa_state_prices,West,3.6211,3.9848,4.3127,5.4709
+2026-12-14,CA,California,aaa_state_prices,West,5.2150,5.4507,5.6508,7.1037
+2026-12-14,CO,Colorado,aaa_state_prices,West,3.1033,3.4856,3.8171,4.7272
+2026-12-14,CT,Connecticut,aaa_state_prices,Northeast,3.5989,4.3338,4.7178,5.7899
+2026-12-14,DC,District of Columbia,aaa_state_prices,Northeast,3.8949,4.5132,4.9200,6.1773
+2026-12-14,DE,Delaware,aaa_state_prices,Northeast,3.2838,3.8865,4.1842,5.4180
+2026-12-14,FL,Florida,aaa_state_prices,South,3.3146,3.7874,4.1237,5.1840
+2026-12-14,GA,Georgia,aaa_state_prices,South,2.9361,3.4233,3.8719,4.8717
+2026-12-14,HI,Hawaii,aaa_state_prices,West,5.5370,5.8246,6.0846,7.1775
+2026-12-14,IA,Iowa,aaa_state_prices,Midwest,2.9902,3.3391,3.8988,4.6924
+2026-12-14,ID,Idaho,aaa_state_prices,West,3.2864,3.6036,3.8596,5.1933
+2026-12-14,IL,Illinois,aaa_state_prices,Midwest,3.6206,4.2414,4.8072,5.3161
+2026-12-14,IN,Indiana,aaa_state_prices,Midwest,3.4319,4.0307,4.5529,5.4708
+2026-12-14,KS,Kansas,aaa_state_prices,Midwest,3.0405,3.4010,3.7826,4.5825
+2026-12-14,KY,Kentucky,aaa_state_prices,South,3.1017,3.6904,4.1299,5.0510
+2026-12-14,LA,Louisiana,aaa_state_prices,South,3.0542,3.5604,3.9496,4.8797
+2026-12-14,MA,Massachusetts,aaa_state_prices,Northeast,3.4919,4.1653,4.5880,5.6254
+2026-12-14,MD,Maryland,aaa_state_prices,Northeast,3.3521,3.9623,4.2854,5.4656
+2026-12-14,ME,Maine,aaa_state_prices,Northeast,3.4784,3.9978,4.5165,5.5932
+2026-12-14,MI,Michigan,aaa_state_prices,Midwest,3.5327,4.1970,4.7996,5.3659
+2026-12-14,MN,Minnesota,aaa_state_prices,Midwest,3.1051,3.5685,4.1079,4.9234
+2026-12-14,MO,Missouri,aaa_state_prices,Midwest,2.9953,3.3799,3.7306,4.7404
+2026-12-14,MS,Mississippi,aaa_state_prices,South,3.1578,3.6486,4.0478,4.9170
+2026-12-14,MT,Montana,aaa_state_prices,West,3.3088,3.6257,3.9970,4.7118
+2026-12-14,NC,North Carolina,aaa_state_prices,South,3.1992,3.6721,4.0732,4.9648
+2026-12-14,ND,North Dakota,aaa_state_prices,Midwest,3.1240,3.5222,3.9229,4.8700
+2026-12-14,NE,Nebraska,aaa_state_prices,Midwest,3.1255,3.4133,3.8762,4.7276
+2026-12-14,NH,New Hampshire,aaa_state_prices,Northeast,3.4723,4.0807,4.5399,5.5347
+2026-12-14,NJ,New Jersey,aaa_state_prices,Northeast,3.5168,4.1398,4.4892,5.4677
+2026-12-14,NM,New Mexico,aaa_state_prices,West,3.2327,3.6607,3.9889,4.8746
+2026-12-14,NV,Nevada,aaa_state_prices,West,4.3782,4.6900,4.9909,6.0737
+2026-12-14,NY,New York,aaa_state_prices,Northeast,3.7314,4.3132,4.7089,5.9182
+2026-12-14,OH,Ohio,aaa_state_prices,Midwest,2.8593,3.4119,3.9535,5.1122
+2026-12-14,OK,Oklahoma,aaa_state_prices,South,2.8918,3.3422,3.6321,4.4098
+2026-12-14,OR,Oregon,aaa_state_prices,West,3.8742,4.1276,4.4249,5.7784
+2026-12-14,PA,Pennsylvania,aaa_state_prices,Northeast,3.7529,4.2388,4.6389,5.9608
+2026-12-14,RI,Rhode Island,aaa_state_prices,Northeast,3.4044,4.1596,4.5316,5.4325
+2026-12-14,SC,South Carolina,aaa_state_prices,South,3.1511,3.6191,4.0192,4.8208
+2026-12-14,SD,South Dakota,aaa_state_prices,Midwest,3.0268,3.3115,3.7991,4.6900
+2026-12-14,TN,Tennessee,aaa_state_prices,South,3.0885,3.5918,4.0086,5.0355
+2026-12-14,TX,Texas,aaa_state_prices,South,2.9534,3.4747,3.8552,4.7093
+2026-12-14,UT,Utah,aaa_state_prices,West,3.2889,3.5674,3.8087,5.1267
+2026-12-14,VA,Virginia,aaa_state_prices,South,3.3724,3.9058,4.3010,5.5511
+2026-12-14,VT,Vermont,aaa_state_prices,Northeast,3.6521,4.2652,4.7006,5.5723
+2026-12-14,WA,Washington,aaa_state_prices,West,4.2306,4.5324,4.7920,6.2348
+2026-12-14,WI,Wisconsin,aaa_state_prices,Midwest,3.0675,3.6682,4.2222,5.0252
+2026-12-14,WV,West Virginia,aaa_state_prices,South,3.3984,3.8296,4.2872,5.5983
+2026-12-14,WY,Wyoming,aaa_state_prices,West,3.3519,3.6564,3.9232,5.1563

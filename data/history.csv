@@ -1427,54 +1427,54 @@ date,item_id,item,source,region,regular_usd_per_gallon,midgrade_usd_per_gallon,p
 2026-12-15,WI,Wisconsin,aaa_state_prices,Midwest,3.0557,3.6458,4.2052,4.9943
 2026-12-15,WV,West Virginia,aaa_state_prices,South,3.3948,3.8212,4.2716,5.5886
 2026-12-15,WY,Wyoming,aaa_state_prices,West,3.3298,3.6187,3.9079,5.1181
-2026-12-16,AK,Alaska,aaa_state_prices,West,3.9400,4.1260,4.3649,5.5695
-2026-12-16,AL,Alabama,aaa_state_prices,South,3.0986,3.5898,4.0045,4.9815
-2026-12-16,AR,Arkansas,aaa_state_prices,South,2.9384,3.4486,3.8421,4.7358
-2026-12-16,AZ,Arizona,aaa_state_prices,West,3.5847,3.9484,4.2812,5.3956
-2026-12-16,CA,California,aaa_state_prices,West,5.1916,5.4280,5.6279,7.0378
-2026-12-16,CO,Colorado,aaa_state_prices,West,3.0517,3.4212,3.7557,4.6280
-2026-12-16,CT,Connecticut,aaa_state_prices,Northeast,3.5736,4.2677,4.6999,5.7538
-2026-12-16,DC,District of Columbia,aaa_state_prices,Northeast,3.8852,4.5044,4.8618,6.1398
-2026-12-16,DE,Delaware,aaa_state_prices,Northeast,3.2776,3.8747,4.1641,5.3972
-2026-12-16,FL,Florida,aaa_state_prices,South,3.3137,3.7995,4.1252,5.1570
-2026-12-16,GA,Georgia,aaa_state_prices,South,2.9179,3.3944,3.8318,4.8101
-2026-12-16,HI,Hawaii,aaa_state_prices,West,5.5380,5.8090,6.0407,7.1816
-2026-12-16,IA,Iowa,aaa_state_prices,Midwest,2.9581,3.3342,3.8582,4.6202
-2026-12-16,ID,Idaho,aaa_state_prices,West,3.2446,3.5633,3.8333,5.0988
-2026-12-16,IL,Illinois,aaa_state_prices,Midwest,3.5906,4.2053,4.7604,5.2424
-2026-12-16,IN,Indiana,aaa_state_prices,Midwest,3.3703,3.9705,4.4917,5.3705
-2026-12-16,KS,Kansas,aaa_state_prices,Midwest,3.0206,3.3858,3.7441,4.5012
-2026-12-16,KY,Kentucky,aaa_state_prices,South,3.0531,3.6461,4.0709,4.9718
-2026-12-16,LA,Louisiana,aaa_state_prices,South,3.0341,3.5257,3.9229,4.8246
-2026-12-16,MA,Massachusetts,aaa_state_prices,Northeast,3.4716,4.1416,4.5631,5.5998
-2026-12-16,MD,Maryland,aaa_state_prices,Northeast,3.3367,3.9541,4.2554,5.4502
-2026-12-16,ME,Maine,aaa_state_prices,Northeast,3.4484,3.9779,4.4775,5.5614
-2026-12-16,MI,Michigan,aaa_state_prices,Midwest,3.4795,4.1394,4.7472,5.2848
-2026-12-16,MN,Minnesota,aaa_state_prices,Midwest,3.0775,3.5405,4.0698,4.8631
-2026-12-16,MO,Missouri,aaa_state_prices,Midwest,2.9837,3.3813,3.7253,4.6605
-2026-12-16,MS,Mississippi,aaa_state_prices,South,3.1314,3.6047,4.0079,4.8742
-2026-12-16,MT,Montana,aaa_state_prices,West,3.3012,3.6167,3.9462,4.6113
-2026-12-16,NC,North Carolina,aaa_state_prices,South,3.1702,3.6342,4.0361,4.9299
-2026-12-16,ND,North Dakota,aaa_state_prices,Midwest,3.1051,3.4768,3.8529,4.8124
-2026-12-16,NE,Nebraska,aaa_state_prices,Midwest,3.1304,3.3915,3.8833,4.6799
-2026-12-16,NH,New Hampshire,aaa_state_prices,Northeast,3.4439,4.0513,4.5105,5.4922
-2026-12-16,NJ,New Jersey,aaa_state_prices,Northeast,3.4823,4.1183,4.4353,5.4046
-2026-12-16,NM,New Mexico,aaa_state_prices,West,3.1829,3.6063,3.9403,4.8192
-2026-12-16,NV,Nevada,aaa_state_prices,West,4.3403,4.6547,4.9649,6.0420
-2026-12-16,NY,New York,aaa_state_prices,Northeast,3.7030,4.2875,4.6879,5.8866
-2026-12-16,OH,Ohio,aaa_state_prices,Midwest,2.7965,3.3458,3.8828,5.0441
-2026-12-16,OK,Oklahoma,aaa_state_prices,South,2.8529,3.2957,3.5974,4.3334
-2026-12-16,OR,Oregon,aaa_state_prices,West,3.8451,4.1165,4.4246,5.7345
-2026-12-16,PA,Pennsylvania,aaa_state_prices,Northeast,3.7267,4.2165,4.6118,5.9177
-2026-12-16,RI,Rhode Island,aaa_state_prices,Northeast,3.3781,4.1626,4.5069,5.4051
-2026-12-16,SC,South Carolina,aaa_state_prices,South,3.1180,3.5839,3.9838,4.7564
-2026-12-16,SD,South Dakota,aaa_state_prices,Midwest,3.0167,3.3057,3.7899,4.6335
-2026-12-16,TN,Tennessee,aaa_state_prices,South,3.0535,3.5567,3.9686,4.9794
-2026-12-16,TX,Texas,aaa_state_prices,South,2.9430,3.4668,3.8463,4.6547
-2026-12-16,UT,Utah,aaa_state_prices,West,3.2268,3.4966,3.7427,5.0456
-2026-12-16,VA,Virginia,aaa_state_prices,South,3.3520,3.8838,4.2754,5.5197
-2026-12-16,VT,Vermont,aaa_state_prices,Northeast,3.6332,4.2657,4.7215,5.5422
-2026-12-16,WA,Washington,aaa_state_prices,West,4.2012,4.4885,4.7469,6.1628
-2026-12-16,WI,Wisconsin,aaa_state_prices,Midwest,3.0472,3.6475,4.2181,4.9667
-2026-12-16,WV,West Virginia,aaa_state_prices,South,3.3818,3.8073,4.2532,5.5917
-2026-12-16,WY,Wyoming,aaa_state_prices,West,3.3376,3.6068,3.9262,5.1092
+2026-12-16,AK,Alaska,aaa_state_prices,West,3.9186,4.1294,4.3876,5.5231
+2026-12-16,AL,Alabama,aaa_state_prices,South,3.0936,3.6023,4.0181,4.9559
+2026-12-16,AR,Arkansas,aaa_state_prices,South,2.9495,3.4507,3.8442,4.6976
+2026-12-16,AZ,Arizona,aaa_state_prices,West,3.5526,3.9280,4.2556,5.3215
+2026-12-16,CA,California,aaa_state_prices,West,5.1728,5.4166,5.6099,6.9950
+2026-12-16,CO,Colorado,aaa_state_prices,West,3.0242,3.4035,3.7387,4.6003
+2026-12-16,CT,Connecticut,aaa_state_prices,Northeast,3.5522,4.2680,4.6785,5.7325
+2026-12-16,DC,District of Columbia,aaa_state_prices,Northeast,3.8812,4.5454,4.9402,6.1629
+2026-12-16,DE,Delaware,aaa_state_prices,Northeast,3.2533,3.8702,4.1605,5.3746
+2026-12-16,FL,Florida,aaa_state_prices,South,3.3140,3.7971,4.1245,5.1392
+2026-12-16,GA,Georgia,aaa_state_prices,South,2.9063,3.3977,3.8373,4.7953
+2026-12-16,HI,Hawaii,aaa_state_prices,West,5.5234,5.8264,6.0282,7.1832
+2026-12-16,IA,Iowa,aaa_state_prices,Midwest,2.9392,3.2917,3.8320,4.6017
+2026-12-16,ID,Idaho,aaa_state_prices,West,3.2289,3.5419,3.8298,5.0670
+2026-12-16,IL,Illinois,aaa_state_prices,Midwest,3.5702,4.1884,4.7496,5.2103
+2026-12-16,IN,Indiana,aaa_state_prices,Midwest,3.3335,3.9369,4.4636,5.3307
+2026-12-16,KS,Kansas,aaa_state_prices,Midwest,3.0112,3.3792,3.7335,4.4822
+2026-12-16,KY,Kentucky,aaa_state_prices,South,3.0255,3.6182,4.0573,4.9254
+2026-12-16,LA,Louisiana,aaa_state_prices,South,3.0359,3.5640,3.9745,4.7992
+2026-12-16,MA,Massachusetts,aaa_state_prices,Northeast,3.4503,4.1339,4.5479,5.5725
+2026-12-16,MD,Maryland,aaa_state_prices,Northeast,3.3131,3.9395,4.2459,5.4250
+2026-12-16,ME,Maine,aaa_state_prices,Northeast,3.4300,3.9669,4.4762,5.5438
+2026-12-16,MI,Michigan,aaa_state_prices,Midwest,3.4485,4.1175,4.7249,5.2502
+2026-12-16,MN,Minnesota,aaa_state_prices,Midwest,3.0674,3.5384,4.0565,4.8334
+2026-12-16,MO,Missouri,aaa_state_prices,Midwest,2.9817,3.3803,3.7288,4.6262
+2026-12-16,MS,Mississippi,aaa_state_prices,South,3.1207,3.6094,4.0235,4.8368
+2026-12-16,MT,Montana,aaa_state_prices,West,3.2984,3.5993,3.9569,4.5822
+2026-12-16,NC,North Carolina,aaa_state_prices,South,3.1657,3.6440,4.0469,4.9133
+2026-12-16,ND,North Dakota,aaa_state_prices,Midwest,3.0883,3.4596,3.8535,4.7612
+2026-12-16,NE,Nebraska,aaa_state_prices,Midwest,3.1659,3.4168,3.9259,4.6510
+2026-12-16,NH,New Hampshire,aaa_state_prices,Northeast,3.4245,4.0506,4.4993,5.4730
+2026-12-16,NJ,New Jersey,aaa_state_prices,Northeast,3.4631,4.1022,4.4198,5.3744
+2026-12-16,NM,New Mexico,aaa_state_prices,West,3.1634,3.5857,3.9217,4.7895
+2026-12-16,NV,Nevada,aaa_state_prices,West,4.3078,4.6348,4.9398,5.9956
+2026-12-16,NY,New York,aaa_state_prices,Northeast,3.6837,4.2741,4.6756,5.8644
+2026-12-16,OH,Ohio,aaa_state_prices,Midwest,2.7564,3.3082,3.8529,5.0066
+2026-12-16,OK,Oklahoma,aaa_state_prices,South,2.8478,3.2893,3.5865,4.2953
+2026-12-16,OR,Oregon,aaa_state_prices,West,3.8277,4.0931,4.4022,5.7034
+2026-12-16,PA,Pennsylvania,aaa_state_prices,Northeast,3.7041,4.2020,4.5986,5.8859
+2026-12-16,RI,Rhode Island,aaa_state_prices,Northeast,3.3708,4.1471,4.4935,5.3712
+2026-12-16,SC,South Carolina,aaa_state_prices,South,3.1163,3.5891,3.9889,4.7274
+2026-12-16,SD,South Dakota,aaa_state_prices,Midwest,3.0294,3.2983,3.7805,4.6083
+2026-12-16,TN,Tennessee,aaa_state_prices,South,3.0315,3.5459,3.9641,4.9391
+2026-12-16,TX,Texas,aaa_state_prices,South,2.9382,3.4654,3.8477,4.6291
+2026-12-16,UT,Utah,aaa_state_prices,West,3.2031,3.4730,3.7158,5.0113
+2026-12-16,VA,Virginia,aaa_state_prices,South,3.3367,3.8761,4.2703,5.4942
+2026-12-16,VT,Vermont,aaa_state_prices,Northeast,3.6153,4.2515,4.6994,5.5048
+2026-12-16,WA,Washington,aaa_state_prices,West,4.1768,4.4906,4.7436,6.1383
+2026-12-16,WI,Wisconsin,aaa_state_prices,Midwest,3.0339,3.6393,4.2152,4.9227
+2026-12-16,WV,West Virginia,aaa_state_prices,South,3.3638,3.7917,4.2385,5.5607
+2026-12-16,WY,Wyoming,aaa_state_prices,West,3.3232,3.6120,3.9292,5.0878

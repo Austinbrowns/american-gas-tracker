@@ -8,16 +8,16 @@ Movement is ranked by the largest absolute percentage change among regular, mid-
 ### Biggest moves
 | State | Field | Old | New | Difference | Score |
 |---|---|---:|---:|---:|---:|
-| Montana | premium_usd_per_gallon | $4.0103 | $3.9462 | -0.0641 | 1.60% |
-| Ohio | regular_usd_per_gallon | $2.8373 | $2.7965 | -0.0408 | 1.44% |
-| Arkansas | premium_usd_per_gallon | $3.7913 | $3.8421 | +0.0508 | 1.34% |
-| Indiana | regular_usd_per_gallon | $3.4147 | $3.3703 | -0.0444 | 1.30% |
-| Michigan | regular_usd_per_gallon | $3.5218 | $3.4795 | -0.0423 | 1.20% |
-| Missouri | diesel_usd_per_gallon | $4.7170 | $4.6605 | -0.0565 | 1.20% |
-| Alaska | premium_usd_per_gallon | $4.4163 | $4.3649 | -0.0514 | 1.16% |
-| Colorado | midgrade_usd_per_gallon | $3.4605 | $3.4212 | -0.0393 | 1.14% |
-| Utah | regular_usd_per_gallon | $3.2631 | $3.2268 | -0.0363 | 1.11% |
-| Idaho | diesel_usd_per_gallon | $5.1507 | $5.0988 | -0.0519 | 1.01% |
+| Ohio | regular_usd_per_gallon | $2.8373 | $2.7564 | -0.0809 | 2.85% |
+| Indiana | regular_usd_per_gallon | $3.4147 | $3.3335 | -0.0812 | 2.38% |
+| Iowa | midgrade_usd_per_gallon | $3.3657 | $3.2917 | -0.0740 | 2.20% |
+| Arizona | diesel_usd_per_gallon | $5.4354 | $5.3215 | -0.1139 | 2.10% |
+| Nebraska | regular_usd_per_gallon | $3.1010 | $3.1659 | +0.0649 | 2.09% |
+| Michigan | regular_usd_per_gallon | $3.5218 | $3.4485 | -0.0733 | 2.08% |
+| Montana | diesel_usd_per_gallon | $4.6780 | $4.5822 | -0.0958 | 2.05% |
+| Missouri | diesel_usd_per_gallon | $4.7170 | $4.6262 | -0.0908 | 1.92% |
+| Kentucky | regular_usd_per_gallon | $3.0834 | $3.0255 | -0.0579 | 1.88% |
+| Utah | regular_usd_per_gallon | $3.2631 | $3.2031 | -0.0600 | 1.84% |
 
 ### Appeared or disappeared
 - Appeared: None

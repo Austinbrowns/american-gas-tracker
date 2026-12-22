@@ -1,4 +1,4 @@
-## American Gas Price Report — 2026-12-21
+## American Gas Price Report — 2026-12-22
 
 Movement is ranked by the largest absolute percentage change among regular, mid-grade, premium, and diesel prices for each state.
 
@@ -8,16 +8,16 @@ Movement is ranked by the largest absolute percentage change among regular, mid-
 ### Biggest moves
 | State | Field | Old | New | Difference | Score |
 |---|---|---:|---:|---:|---:|
-| South Dakota | diesel_usd_per_gallon | $4.4542 | $4.3794 | -0.0748 | 1.68% |
-| Georgia | diesel_usd_per_gallon | $4.6218 | $4.5563 | -0.0655 | 1.42% |
-| Hawaii | diesel_usd_per_gallon | $7.1833 | $7.0861 | -0.0972 | 1.35% |
-| Tennessee | midgrade_usd_per_gallon | $3.5467 | $3.5005 | -0.0462 | 1.30% |
-| Wyoming | regular_usd_per_gallon | $3.2347 | $3.1930 | -0.0417 | 1.29% |
-| Arkansas | midgrade_usd_per_gallon | $3.4458 | $3.4015 | -0.0443 | 1.29% |
-| New Mexico | midgrade_usd_per_gallon | $3.5144 | $3.5583 | +0.0439 | 1.25% |
-| Mississippi | diesel_usd_per_gallon | $4.6917 | $4.6336 | -0.0581 | 1.24% |
-| South Carolina | midgrade_usd_per_gallon | $3.5318 | $3.4882 | -0.0436 | 1.23% |
-| Oklahoma | premium_usd_per_gallon | $3.5317 | $3.4933 | -0.0384 | 1.09% |
+| Ohio | midgrade_usd_per_gallon | $3.1447 | $3.3682 | +0.2235 | 7.11% |
+| Colorado | regular_usd_per_gallon | $2.9738 | $3.0990 | +0.1252 | 4.21% |
+| Michigan | regular_usd_per_gallon | $3.3539 | $3.4626 | +0.1087 | 3.24% |
+| South Carolina | midgrade_usd_per_gallon | $3.4882 | $3.5809 | +0.0927 | 2.66% |
+| South Dakota | regular_usd_per_gallon | $2.9403 | $3.0160 | +0.0757 | 2.57% |
+| Utah | regular_usd_per_gallon | $3.0688 | $3.1417 | +0.0729 | 2.38% |
+| New Mexico | midgrade_usd_per_gallon | $3.5583 | $3.6333 | +0.0750 | 2.11% |
+| Kentucky | midgrade_usd_per_gallon | $3.4810 | $3.5482 | +0.0672 | 1.93% |
+| Minnesota | midgrade_usd_per_gallon | $3.4841 | $3.5463 | +0.0622 | 1.79% |
+| Wyoming | regular_usd_per_gallon | $3.1930 | $3.2437 | +0.0507 | 1.59% |
 
 ### Appeared or disappeared
 - Appeared: None

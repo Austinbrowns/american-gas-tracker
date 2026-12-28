@@ -1,4 +1,4 @@
-## American Gas Price Report — 2026-12-27
+## American Gas Price Report — 2026-12-28
 
 Movement is ranked by the largest absolute percentage change among regular, mid-grade, premium, and diesel prices for each state.
 
@@ -8,16 +8,16 @@ Movement is ranked by the largest absolute percentage change among regular, mid-
 ### Biggest moves
 | State | Field | Old | New | Difference | Score |
 |---|---|---:|---:|---:|---:|
-| District of Columbia | diesel_usd_per_gallon | $5.9446 | $6.0513 | +0.1067 | 1.79% |
-| South Dakota | diesel_usd_per_gallon | $4.3239 | $4.2562 | -0.0677 | 1.57% |
-| Arkansas | midgrade_usd_per_gallon | $3.4011 | $3.3570 | -0.0441 | 1.30% |
-| North Dakota | diesel_usd_per_gallon | $4.5376 | $4.4811 | -0.0565 | 1.25% |
-| Nevada | diesel_usd_per_gallon | $5.7000 | $5.6311 | -0.0689 | 1.21% |
-| Oklahoma | diesel_usd_per_gallon | $4.0684 | $4.0193 | -0.0491 | 1.21% |
-| Vermont | midgrade_usd_per_gallon | $4.1725 | $4.1228 | -0.0497 | 1.19% |
-| South Carolina | midgrade_usd_per_gallon | $3.5208 | $3.4797 | -0.0411 | 1.17% |
-| Delaware | premium_usd_per_gallon | $4.0890 | $4.0417 | -0.0473 | 1.16% |
-| Tennessee | premium_usd_per_gallon | $3.8329 | $3.7938 | -0.0391 | 1.02% |
+| District of Columbia | premium_usd_per_gallon | $4.8559 | $4.7945 | -0.0614 | 1.26% |
+| New Mexico | premium_usd_per_gallon | $4.0589 | $4.0113 | -0.0476 | 1.17% |
+| Washington | midgrade_usd_per_gallon | $4.3299 | $4.3659 | +0.0360 | 0.83% |
+| Arkansas | midgrade_usd_per_gallon | $3.3570 | $3.3842 | +0.0272 | 0.81% |
+| Maryland | premium_usd_per_gallon | $4.1164 | $4.1448 | +0.0284 | 0.69% |
+| Nebraska | midgrade_usd_per_gallon | $3.3395 | $3.3190 | -0.0205 | 0.61% |
+| Wyoming | midgrade_usd_per_gallon | $3.5005 | $3.5208 | +0.0203 | 0.58% |
+| Hawaii | regular_usd_per_gallon | $5.5018 | $5.4705 | -0.0313 | 0.57% |
+| New Hampshire | premium_usd_per_gallon | $4.3320 | $4.3566 | +0.0246 | 0.57% |
+| Ohio | regular_usd_per_gallon | $2.7973 | $2.7828 | -0.0145 | 0.52% |
 
 ### Appeared or disappeared
 - Appeared: None

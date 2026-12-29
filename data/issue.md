@@ -1,4 +1,4 @@
-## American Gas Price Report — 2026-12-28
+## American Gas Price Report — 2026-12-29
 
 Movement is ranked by the largest absolute percentage change among regular, mid-grade, premium, and diesel prices for each state.
 
@@ -8,16 +8,16 @@ Movement is ranked by the largest absolute percentage change among regular, mid-
 ### Biggest moves
 | State | Field | Old | New | Difference | Score |
 |---|---|---:|---:|---:|---:|
-| District of Columbia | premium_usd_per_gallon | $4.8559 | $4.7945 | -0.0614 | 1.26% |
-| New Mexico | premium_usd_per_gallon | $4.0589 | $4.0113 | -0.0476 | 1.17% |
-| Washington | midgrade_usd_per_gallon | $4.3299 | $4.3659 | +0.0360 | 0.83% |
-| Arkansas | midgrade_usd_per_gallon | $3.3570 | $3.3842 | +0.0272 | 0.81% |
-| Maryland | premium_usd_per_gallon | $4.1164 | $4.1448 | +0.0284 | 0.69% |
-| Nebraska | midgrade_usd_per_gallon | $3.3395 | $3.3190 | -0.0205 | 0.61% |
-| Wyoming | midgrade_usd_per_gallon | $3.5005 | $3.5208 | +0.0203 | 0.58% |
-| Hawaii | regular_usd_per_gallon | $5.5018 | $5.4705 | -0.0313 | 0.57% |
-| New Hampshire | premium_usd_per_gallon | $4.3320 | $4.3566 | +0.0246 | 0.57% |
-| Ohio | regular_usd_per_gallon | $2.7973 | $2.7828 | -0.0145 | 0.52% |
+| Tennessee | midgrade_usd_per_gallon | $3.3970 | $3.4833 | +0.0863 | 2.54% |
+| Illinois | midgrade_usd_per_gallon | $4.0751 | $4.1666 | +0.0915 | 2.25% |
+| Texas | midgrade_usd_per_gallon | $3.4148 | $3.4670 | +0.0522 | 1.53% |
+| Michigan | regular_usd_per_gallon | $3.4773 | $3.4299 | -0.0474 | 1.36% |
+| Kentucky | premium_usd_per_gallon | $3.9497 | $4.0029 | +0.0532 | 1.35% |
+| North Dakota | diesel_usd_per_gallon | $4.4937 | $4.5541 | +0.0604 | 1.34% |
+| South Dakota | diesel_usd_per_gallon | $4.2582 | $4.3149 | +0.0567 | 1.33% |
+| Nebraska | diesel_usd_per_gallon | $4.2850 | $4.3402 | +0.0552 | 1.29% |
+| Delaware | premium_usd_per_gallon | $4.0495 | $4.0991 | +0.0496 | 1.22% |
+| New Mexico | midgrade_usd_per_gallon | $3.6867 | $3.6461 | -0.0406 | 1.10% |
 
 ### Appeared or disappeared
 - Appeared: None

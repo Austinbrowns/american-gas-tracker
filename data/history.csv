@@ -2243,3 +2243,54 @@ date,item_id,item,source,region,regular_usd_per_gallon,midgrade_usd_per_gallon,p
 2026-12-31,WI,Wisconsin,aaa_state_prices,Midwest,2.9467,3.5701,4.1118,4.5304
 2026-12-31,WV,West Virginia,aaa_state_prices,South,3.1671,3.5889,4.0237,5.2766
 2026-12-31,WY,Wyoming,aaa_state_prices,West,3.1874,3.5053,3.7998,4.6984
+2027-01-01,AK,Alaska,aaa_state_prices,West,3.8276,4.0550,4.3084,5.2574
+2027-01-01,AL,Alabama,aaa_state_prices,South,3.0246,3.5347,3.9423,4.6566
+2027-01-01,AR,Arkansas,aaa_state_prices,South,2.9239,3.4240,3.8024,4.3527
+2027-01-01,AZ,Arizona,aaa_state_prices,West,3.4069,3.7664,4.1051,4.8884
+2027-01-01,CA,California,aaa_state_prices,West,5.1831,5.4119,5.6129,6.6415
+2027-01-01,CO,Colorado,aaa_state_prices,West,3.0524,3.4626,3.7947,4.3117
+2027-01-01,CT,Connecticut,aaa_state_prices,Northeast,3.4335,4.1616,4.5779,5.5353
+2027-01-01,DC,District of Columbia,aaa_state_prices,Northeast,3.7900,4.4759,4.8264,5.9654
+2027-01-01,DE,Delaware,aaa_state_prices,Northeast,3.1048,3.7782,4.0672,5.1128
+2027-01-01,FL,Florida,aaa_state_prices,South,3.1996,3.6674,4.0101,4.8660
+2027-01-01,GA,Georgia,aaa_state_prices,South,2.9325,3.4509,3.8823,4.5559
+2027-01-01,HI,Hawaii,aaa_state_prices,West,5.4917,5.7648,6.0353,7.1117
+2027-01-01,IA,Iowa,aaa_state_prices,Midwest,2.8602,3.1602,3.7746,4.2218
+2027-01-01,ID,Idaho,aaa_state_prices,West,3.0987,3.3987,3.6808,4.6477
+2027-01-01,IL,Illinois,aaa_state_prices,Midwest,3.6034,4.2224,4.7785,4.8064
+2027-01-01,IN,Indiana,aaa_state_prices,Midwest,3.4886,4.0736,4.5985,4.9087
+2027-01-01,KS,Kansas,aaa_state_prices,Midwest,2.8928,3.2473,3.6243,4.1491
+2027-01-01,KY,Kentucky,aaa_state_prices,South,3.0262,3.6130,4.0508,4.5767
+2027-01-01,LA,Louisiana,aaa_state_prices,South,3.0023,3.5354,3.9349,4.5472
+2027-01-01,MA,Massachusetts,aaa_state_prices,Northeast,3.3424,4.0108,4.4282,5.3501
+2027-01-01,MD,Maryland,aaa_state_prices,Northeast,3.2374,3.8592,4.1692,5.1433
+2027-01-01,ME,Maine,aaa_state_prices,Northeast,3.3445,3.8769,4.3696,5.3797
+2027-01-01,MI,Michigan,aaa_state_prices,Midwest,3.3463,3.9905,4.5880,4.8211
+2027-01-01,MN,Minnesota,aaa_state_prices,Midwest,3.0254,3.5103,4.0405,4.4949
+2027-01-01,MO,Missouri,aaa_state_prices,Midwest,2.9756,3.3822,3.7221,4.2152
+2027-01-01,MS,Mississippi,aaa_state_prices,South,3.0360,3.5202,3.9251,4.5029
+2027-01-01,MT,Montana,aaa_state_prices,West,3.2482,3.5711,3.9120,4.3316
+2027-01-01,NC,North Carolina,aaa_state_prices,South,3.1501,3.6399,4.0365,4.6816
+2027-01-01,ND,North Dakota,aaa_state_prices,Midwest,3.0199,3.3876,3.7556,4.4957
+2027-01-01,NE,Nebraska,aaa_state_prices,Midwest,3.0629,3.3060,3.8349,4.2583
+2027-01-01,NH,New Hampshire,aaa_state_prices,Northeast,3.2892,3.8874,4.3380,5.2299
+2027-01-01,NJ,New Jersey,aaa_state_prices,Northeast,3.3561,3.9834,4.2925,5.0878
+2027-01-01,NM,New Mexico,aaa_state_prices,West,3.1198,3.5662,3.8930,4.4508
+2027-01-01,NV,Nevada,aaa_state_prices,West,4.1867,4.4798,4.7971,5.5597
+2027-01-01,NY,New York,aaa_state_prices,Northeast,3.5355,4.1105,4.5052,5.6524
+2027-01-01,OH,Ohio,aaa_state_prices,Midwest,2.8817,3.4420,3.9815,4.5553
+2027-01-01,OK,Oklahoma,aaa_state_prices,South,2.8118,3.2545,3.5563,3.9640
+2027-01-01,OR,Oregon,aaa_state_prices,West,3.6895,3.9544,4.2428,5.3402
+2027-01-01,PA,Pennsylvania,aaa_state_prices,Northeast,3.5806,4.0826,4.4634,5.6457
+2027-01-01,RI,Rhode Island,aaa_state_prices,Northeast,3.3008,4.0312,4.4274,5.1843
+2027-01-01,SC,South Carolina,aaa_state_prices,South,3.0139,3.5031,3.8939,4.3988
+2027-01-01,SD,South Dakota,aaa_state_prices,Midwest,3.0261,3.2934,3.8018,4.2389
+2027-01-01,TN,Tennessee,aaa_state_prices,South,3.0162,3.5434,3.9476,4.5699
+2027-01-01,TX,Texas,aaa_state_prices,South,2.9318,3.4645,3.8420,4.2710
+2027-01-01,UT,Utah,aaa_state_prices,West,3.0909,3.3669,3.6049,4.6170
+2027-01-01,VA,Virginia,aaa_state_prices,South,3.2303,3.7591,4.1571,5.2823
+2027-01-01,VT,Vermont,aaa_state_prices,Northeast,3.5170,4.1339,4.5691,5.2435
+2027-01-01,WA,Washington,aaa_state_prices,West,4.0732,4.3654,4.6268,5.7923
+2027-01-01,WI,Wisconsin,aaa_state_prices,Midwest,2.9415,3.5653,4.1030,4.5020
+2027-01-01,WV,West Virginia,aaa_state_prices,South,3.1573,3.5790,4.0073,5.2618
+2027-01-01,WY,Wyoming,aaa_state_prices,West,3.1718,3.5065,3.7910,4.6763
